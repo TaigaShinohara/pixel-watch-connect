@@ -1,0 +1,6 @@
+watch-connect-gui.zip
+PixelWatchConnect-notarize.zip
+dist/
+*.bak-*
+*.textClipping
+.DS_Store
